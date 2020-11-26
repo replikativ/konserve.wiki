@@ -9,4 +9,3 @@ These libraries are:
 - [konserve-leveldb](https://github.com/replikativ/konserve-leveldb)
 - [konserve-clutch](https://github.com/replikativ/konserve-clutch)
 - [konserve-carmine](https://github.com/replikativ/konserve-carmine)
-- [datahike-server](https://github.com/replikativ/datahike-server)
